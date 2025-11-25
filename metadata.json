@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Candy Crush",
+  "description": "A match-3 puzzle game powered by Phaser and Google Gemini. Features dynamic level generation via AI.",
+  "requestFramePermissions": []
+}
